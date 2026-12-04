@@ -1,1 +1,1 @@
-# curso_python
+# Curso Construção de Sistemas Inteligentes
