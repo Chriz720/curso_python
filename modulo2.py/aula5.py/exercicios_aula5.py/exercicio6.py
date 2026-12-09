@@ -13,5 +13,5 @@ vendas_acima_20 = vendas[vendas["valor_total"] > 20]
 vendas_acima_20.to_csv(arquivo_saida, index=False, encoding="utf-8")
 
 print("Vendas com valor total superior a R$ 20:")
-print(vendas_acima_20)
+print(vendas_acima_20.to_string(index=False))
 print(f"Vendas acima de R$ 20 salvas em: {arquivo_saida}")
